@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Conectando Campo e Cidade</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar animate-fadeIn">
+            <div class="logo">
+                <i class="fa-solid fa-seedling"></i> <span>Agrinho 2026</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Inovação e Sustentabilidade no Campo</h1>
+            <p>Cultivando o conhecimento hoje para colher um futuro melhor amanhã. Conheça as iniciativas do Programa Agrinho 2026.</p>
+            <a href="#sobre" class="btn-primary">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container">
+        <h2>O Programa Agrinho</h2>
+        <div class="sobre-grid">
+            <div class="sobre-text">
+                <p>O Agrinho é o maior programa de responsabilidade social do setor agropastoril, integrando a educação fundamental e o desenvolvimento sustentável. Em 2026, nosso foco está em aproximar a tecnologia do campo das novas gerações, mostrando que a sustentabilidade e a inovação caminham juntas.</p>
+                <p>Através de concursos, projetos escolares e parcerias, incentivamos a pesquisa, a criatividade e a cidadania em milhares de alunos e professores.</p>
+            </div>
+            <div class="sobre-img">
+                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=600" alt="Plantação jovem crescendo">
+            </div>
+        </div>
+    </section>
+
+    <section id="pilares" class="bg-light">
+        <div class="container">
+            <h2 class="text-center">Nossos Pilares para 2026</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <i class="fa-solid fa-leaf card-icon"></i>
+                    <h3>Sustentabilidade</h3>
+                    <p>Práticas agrícolas que respeitam o meio ambiente e preservam os recursos naturais para o futuro.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-microchip card-icon"></i>
+                    <h3>Tecnologia no Campo</h3>
+                    <p>A digitalização e o uso de drones, sensores e IA para otimizar a produção e reduzir desperdícios.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-graduation-cap card-icon"></i>
+                    <h3>Educação Cidadã</h3>
+                    <p>Formar jovens conscientes de seu papel na sociedade, valorizando o trabalho rural.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="container">
+        <h2 class="text-center">Projetos em Destaque</h2>
+        <div class="galeria">
+            <div class="galeria-item">
+                <img src="https://images.unsplash.com/photo-1516253593875-bd7ba052fbc5?auto=format&fit=crop&q=80&w=400" alt="Horta escolar">
+                <div class="galeria-info">
+                    <h4>Hortas Inteligentes</h4>
+                    <p>Automação escolar com Arduino.</p>
+                </div>
+            </div>
+            <div class="galeria-item">
+                <img src="https://images.unsplash.com/photo-1444858291040-58f756a3bdd6?auto=format&fit=crop&q=80&w=400" alt="Energia solar">
+                <div class="galeria-info">
+                    <h4>Energia Limpa</h4>
+                    <p>Uso de painéis solares em pequenas propriedades.</p>
+                </div>
+            </div>
+            <div class="galeria-item">
+                <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&q=80&w=400" alt="Crianças estudando">
+                <div class="galeria-info">
+                    <h4>Reciclagem Orgânica</h4>
+                    <p>Compostagem eficiente nas escolas rurais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="bg-light">
+        <div class="container container-small">
+            <h2 class="text-center">Participe do Agrinho 2026</h2>
+            <p class="text-center">Dúvidas sobre as inscrições ou regulamento? Envie uma mensagem para a nossa equipe.</p>
+            <form id="form-contato" class="form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Sua Mensagem / Projeto:</label>
+                    <textarea id="mensagem" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary btn-block">Enviar Mensagem</button>
+            </form>
+            <div id="form-feedback" class="hidden text-center success-message"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Programa Agrinho. Desenvolvido para fins educativos.</p>
+        <p>Cultivando Conhecimento, Colhendo Cidadania.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
